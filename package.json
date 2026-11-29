@@ -1,0 +1,38 @@
+{
+  "name": "solaris-observatory",
+  "version": "1.0.0",
+  "description": "SOLARIS — Interactive 3D Solar System Observatory built with Three.js, WebGL, and procedural PBR planetary textures.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Lance0519",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lance0519/Solaris.git"
+  },
+  "homepage": "https://github.com/Lance0519/Solaris#readme",
+  "bugs": {
+    "url": "https://github.com/Lance0519/Solaris/issues"
+  },
+  "keywords": [
+    "threejs",
+    "webgl",
+    "solar-system",
+    "astronomy",
+    "3d",
+    "interactive",
+    "observatory",
+    "procedural-textures",
+    "glsl"
+  ],
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node scripts/verify.mjs",
+    "build:pages": "node scripts/build-pages.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  }
+}
